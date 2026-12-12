@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Greenleaf Campus</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="Registration.html"><span class="brand-mark">g.</span><span>greenleaf<span class="brand-light"> campus</span></span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="Registration.html">Register</a><a href="about.html">About</a><a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap inner-page">
+        <section class="contact-intro"><span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span><h1>Have a question?<br><span>Let's talk.</span></h1><p>Need a hand with registration or want to know more? Send us a message and we'll be happy to help.</p></section>
+        <section class="contact-layout">
+            <div class="contact-details">
+                <span class="eyebrow">GET IN TOUCH</span><h2>Good conversations<br>start with hello.</h2>
+                <div class="contact-item"><span class="contact-icon">✉</span><div><small>EMAIL</small><p>hello@greenleafcampus.example</p></div></div>
+                <div class="contact-item"><span class="contact-icon">⌖</span><div><small>LOCATION</small><p>Student support, Greenleaf Campus</p></div></div>
+                <div class="contact-item"><span class="contact-icon">◷</span><div><small>SUPPORT HOURS</small><p>Monday – Friday · 9:00 AM – 5:00 PM</p></div></div>
+                <p class="contact-hint">These are sample contact details for this student project.</p>
+            </div>
+            <div class="form-card contact-card">
+                <span class="eyebrow">DROP US A NOTE</span><h2>Send a message</h2><p class="form-subtitle">All fields marked with * are required.</p>
+                <form id="contactForm" novalidate>
+                    <div class="field"><label for="contactName">Your name <span>*</span></label><input id="contactName" type="text" placeholder="Your full name" required></div>
+                    <div class="field"><label for="contactEmail">Email address <span>*</span></label><input id="contactEmail" type="email" placeholder="you@example.com" required></div>
+                    <div class="field"><label for="subject">Subject</label><input id="subject" type="text" placeholder="What is this about?"></div>
+                    <div class="field"><label for="message">Your message <span>*</span></label><textarea id="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+                    <p id="contactMessage" class="form-message" role="status" aria-live="polite"></p>
+                    <button class="primary-button" type="submit">Send message <span>↗</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><span>© 2026 Greenleaf Campus</span><span>Made for curious minds <span class="footer-heart">♥</span></span></footer>
+</body>
+</html>

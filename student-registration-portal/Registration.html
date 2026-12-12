@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | Greenleaf</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="Registration.html"><span class="brand-mark">g.</span><span>greenleaf<span class="brand-light"> campus</span></span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a class="active" href="Registration.html">Register</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+        <section class="intro-block">
+            <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h1>A little step towards<br><span>a brighter future.</span></h1>
+            <p>Join our student community. Fill in your details below to get started with your registration.</p>
+            <div class="intro-note"><span class="note-dot"></span> Simple registration · Student friendly · Always welcoming</div>
+        </section>
+
+        <section class="form-card">
+            <div class="card-heading">
+                <div><span class="eyebrow">WELCOME ABOARD</span><h2>Student registration</h2></div>
+                <span class="step-label">FORM 01</span>
+            </div>
+            <p class="form-subtitle">Please provide the information requested below.</p>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-grid">
+                    <div class="field full-width">
+                        <label for="fullName">Full name <span>*</span></label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g. Ayesha Khan" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address <span>*</span></label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone">Phone number <span>*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="03XX XXXXXXX" required>
+                    </div>
+                    <div class="field">
+                        <label for="password">Create password <span>*</span></label>
+                        <div class="password-wrap">
+                            <input type="password" id="password" name="password" placeholder="At least 6 characters" minlength="6" required>
+                            <button class="show-password" type="button" id="togglePassword">Show</button>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="dob">Date of birth</label>
+                        <input type="date" id="dob" name="dob">
+                    </div>
+                    <div class="field full-width">
+                        <span class="field-label">Gender</span>
+                        <div class="radio-row">
+                            <label class="radio-option"><input type="radio" name="gender" value="Male"> Male</label>
+                            <label class="radio-option"><input type="radio" name="gender" value="Female"> Female</label>
+                            <label class="radio-option"><input type="radio" name="gender" value="Other"> Other</label>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="skills">Skills</label>
+                        <input type="text" id="skills" name="skills" placeholder="e.g. HTML, communication">
+                    </div>
+                    <div class="field">
+                        <label for="country">Country</label>
+                        <input type="text" id="country" name="country" placeholder="Your country">
+                    </div>
+                    <div class="field">
+                        <label for="course">Course <span>*</span></label>
+                        <select id="course" name="course" required>
+                            <option value="">Choose your course</option>
+                            <option>BS</option><option>MS</option><option>M.Phil</option><option>PhD</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="photo">Student photo</label>
+                        <input class="file-input" type="file" id="photo" name="photo" accept="image/*">
+                        <div id="photoPreview" class="photo-preview">Your photo preview will appear here.</div>
+                    </div>
+                    <div class="field full-width">
+                        <label for="aboutYourself">A little about yourself</label>
+                        <textarea id="aboutYourself" name="aboutYourself" rows="3" placeholder="Tell us a little about your interests and goals..."></textarea>
+                    </div>
+                    <div class="field full-width">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" name="address" placeholder="House, street, area and city">
+                    </div>
+                </div>
+                <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+                <button class="primary-button" type="submit">Complete registration <span>↗</span></button>
+                <p class="privacy-note">Your details are used only for this registration demonstration.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer"><span>© 2026 Greenleaf Campus</span><span>Made for curious minds <span class="footer-heart">♥</span></span></footer>
+</body>
+</html>
